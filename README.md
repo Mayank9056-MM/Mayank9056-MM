@@ -1,125 +1,61 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:F97316&height=210&section=header&text=Mayank%20Mahajan&fontSize=50&fontColor=FFFFFF&fontAlignY=38&desc=Backend-focused%20Full%20Stack%20Developer&descSize=18&descAlignY=60" alt="Mayank Mahajan" width="100%" />
+```
+███╗   ███╗ █████╗ ██╗   ██╗ █████╗ ███╗   ██╗██╗  ██╗
+████╗ ████║██╔══██╗╚██╗ ██╔╝██╔══██╗████╗  ██║██║ ██╔╝
+██╔████╔██║███████║ ╚████╔╝ ███████║██╔██╗ ██║█████╔╝ 
+██║╚██╔╝██║██╔══██║  ╚██╔╝  ██╔══██║██║╚██╗██║██╔═██╗ 
+██║ ╚═╝ ██║██║  ██║   ██║   ██║  ██║██║ ╚████║██║  ██╗
+╚═╝     ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝
+```
 
-**I build reliable, scalable, production-grade software, and I like knowing how it works all the way down.**
+**Backend-focused full-stack developer**<br>
+I build it, learn how it works, then write it down.
 
-<br />
-
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-F97316?style=for-the-badge&logo=vercel&logoColor=white)](https://www.mayank-mm.me)
-[![Engineering Notes](https://img.shields.io/badge/ENGINEERING_NOTES-0D1117?style=for-the-badge&logo=hashnode&logoColor=F97316)](https://mayankdev.hashnode.dev)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=F97316)](https://www.linkedin.com/in/mayank9056/)
+[Portfolio](https://www.mayank-mm.me/) · [Blog](https://mayankdev.hashnode.dev/) · [LinkedIn](https://www.linkedin.com/in/mayank9056/) · [LeetCode](https://leetcode.com/u/EP17yS6xAn/)
 
 </div>
 
-<br />
+---
 
-## ◆ About
+## About me
 
-I'm a backend-focused full-stack developer. I care about clean architecture, secure authentication, well-designed databases and systems that hold up in production. I document what I learn on my blog, from operating system internals to identity and DSA patterns.
+```cpp
+struct Mayank {
+    string role      = "Backend-focused full-stack developer";
+    string dsa       = "C++";
+    vector<string> learning = {"Operating Systems", "System Design", "Authentication"};
 
-> **Build. Break. Understand. Improve.**
+    void loop() {
+        while (learning.size()) { build(); understand(); write(); }
+    }
+};
+```
 
-<br />
+## Tech stack
 
-## ◆ How I build
+![C++](https://img.shields.io/badge/C++-161B22?style=flat-square&logo=cplusplus&logoColor=58A6FF)
+![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=58A6FF)
+![Java](https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=58A6FF)
+![Node.js](https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=58A6FF)
+![Next.js](https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=58A6FF)
+![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=58A6FF)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=58A6FF)
+![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=58A6FF)
+![Redis](https://img.shields.io/badge/Redis-161B22?style=flat-square&logo=redis&logoColor=58A6FF)
+![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=58A6FF)
 
-| | |
-|---|---|
-| **Clean architecture** | Clear layers, typed contracts and validation at the edges, so a codebase stays easy to change. |
-| **Production mindset** | Authentication, caching, queues, containers and deployment are part of the design from the start. |
-| **Understand the layers** | I learn what sits beneath the framework, from HTTP and databases down to the operating system. |
+## Writing
 
-<br />
+* [Virtual memory explained: your RAM's most convincing lie](https://mayankdev.hashnode.dev/virtual-memory-explained-your-ram-s-most-convincing-lie)
+* [The Dining Philosophers Problem](https://mayankdev.hashnode.dev/the-dining-philosophers-problem-when-5-philosophers-can-t-eat-together)
+* [Producer-Consumer: semaphores through a simple story](https://mayankdev.hashnode.dev/producer-consumer-problem-understanding-semaphores-through-a-simple-story)
 
-## ◆ Tech stack
-
-<table>
-<tr>
-<td width="140"><b>Languages</b></td>
-<td>
-<img src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6" />
-<img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=F7DF1E" />
-<img src="https://img.shields.io/badge/Java-0D1117?style=flat-square&logo=openjdk&logoColor=ED8B00" />
-</td>
-</tr>
-<tr>
-<td><b>Backend</b></td>
-<td>
-<img src="https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs&logoColor=5FA04E" />
-<img src="https://img.shields.io/badge/Express-0D1117?style=flat-square&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/Spring_Boot-0D1117?style=flat-square&logo=springboot&logoColor=6DB33F" />
-</td>
-</tr>
-<tr>
-<td><b>Frontend</b></td>
-<td>
-<img src="https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=61DAFB" />
-</td>
-</tr>
-<tr>
-<td><b>Data</b></td>
-<td>
-<img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=4169E1" />
-<img src="https://img.shields.io/badge/Prisma-0D1117?style=flat-square&logo=prisma&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-0D1117?style=flat-square&logo=mongodb&logoColor=47A248" />
-<img src="https://img.shields.io/badge/Redis-0D1117?style=flat-square&logo=redis&logoColor=DC382D" />
-</td>
-</tr>
-<tr>
-<td><b>Infra and tools</b></td>
-<td>
-<img src="https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=2496ED" />
-<img src="https://img.shields.io/badge/AWS-0D1117?style=flat-square&logo=amazonwebservices&logoColor=FF9900" />
-<img src="https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=F05032" />
-</td>
-</tr>
-<tr>
-<td><b>Fundamentals</b></td>
-<td>Data Structures and Algorithms · System Design · Operating Systems</td>
-</tr>
-</table>
-
-<br />
-
-## ◆ Featured work
-
-| Project | What it is | Stack |
-|---|---|---|
-| **CTF Platform** | A capture-the-flag platform with a story-driven game engine, secure auth flows and async email. | Express · MongoDB · Redis · BullMQ · Resend |
-| **S.P.A.R.K.** | A production college management system (ERP) built as a TypeScript monorepo. | TypeScript · Node.js · Prisma · pnpm |
-
-<br />
-
-## ◆ Writing
-
-I publish on [**Mayank's Engineering Notes**](https://mayankdev.hashnode.dev).
-
-| Series | Focus |
-|---|---|
-| **Operating Systems: Under the Hood** | Boot, processes, memory, system calls and file systems, explained through Linux. |
-| **DSA: From Problems to Patterns** | Learning data structures and algorithms through the patterns behind the problems. |
-| **From Login to Identity** | Authentication and authorization, from simple logins to real identity systems. |
-
-<br />
-
-## ◆ Currently
-
-- Learning operating systems from the ground up and writing about it
-- Solving DSA problems in Java and TypeScript
-- Exploring system design, authentication and security
-- Open to **internship opportunities** in backend and full-stack roles
-
-<br />
-
-## ◆ GitHub
+## Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Mayank9056-MM&show_icons=true&hide_border=false&border_color=30363D&border_radius=10&bg_color=0D1117&title_color=F97316&icon_color=F97316&text_color=C9D1D9" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mayank9056-MM&layout=compact&hide_border=false&border_color=30363D&border_radius=10&bg_color=0D1117&title_color=F97316&text_color=C9D1D9" height="165" alt="Top languages" />
+<img src="https://streak-stats.demolab.com?user=Mayank9056-MM&theme=dark&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub streak" height="165">
+<img src="https://leetcard.jacoblin.cool/EP17yS6xAn?theme=dark" alt="LeetCode stats" height="165">
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F97316,100:0D1117&height=110&section=footer" alt="" width="100%" />
